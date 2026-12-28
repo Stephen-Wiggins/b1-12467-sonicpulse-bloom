@@ -1,0 +1,476 @@
+{
+  "id": 12467,
+  "seed": 203367,
+  "checks": [
+    {
+      "name": "Q1 音轨采样数与帧数",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "Q2 固化独立真值",
+      "ok": true,
+      "detail": [
+        {
+          "frame": 0,
+          "bpm": 128,
+          "peakHz": 141,
+          "active": 47
+        },
+        {
+          "frame": 180,
+          "bpm": 128,
+          "peakHz": 152,
+          "active": 56
+        },
+        {
+          "frame": 359,
+          "bpm": 128,
+          "peakHz": 586,
+          "active": 0
+        }
+      ]
+    },
+    {
+      "name": "V4 1440 F0 逐频段径向映射",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "V1 1440 F0 画面与控件",
+      "ok": true,
+      "detail": {
+        "ink": 57427,
+        "ok": true,
+        "readings": [
+          128,
+          141,
+          47
+        ]
+      }
+    },
+    {
+      "name": "Q3 1440 F0 DFT 及 UI",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "V4 1440 F180 逐频段径向映射",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "V1 1440 F180 画面与控件",
+      "ok": true,
+      "detail": {
+        "ink": 56147,
+        "ok": true,
+        "readings": [
+          128,
+          152,
+          56
+        ]
+      }
+    },
+    {
+      "name": "Q3 1440 F180 DFT 及 UI",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "V4 1440 F359 逐频段径向映射",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "V1 1440 F359 画面与控件",
+      "ok": true,
+      "detail": {
+        "ink": 55630,
+        "ok": true,
+        "readings": [
+          128,
+          586,
+          0
+        ]
+      }
+    },
+    {
+      "name": "Q3 1440 F359 DFT 及 UI",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "V2 三帧异构 1440",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "V4 1280 F0 逐频段径向映射",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "V1 1280 F0 画面与控件",
+      "ok": true,
+      "detail": {
+        "ink": 54959,
+        "ok": true,
+        "readings": [
+          128,
+          141,
+          47
+        ]
+      }
+    },
+    {
+      "name": "Q3 1280 F0 DFT 及 UI",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "V4 1280 F180 逐频段径向映射",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "V1 1280 F180 画面与控件",
+      "ok": true,
+      "detail": {
+        "ink": 56294,
+        "ok": true,
+        "readings": [
+          128,
+          152,
+          56
+        ]
+      }
+    },
+    {
+      "name": "Q3 1280 F180 DFT 及 UI",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "V4 1280 F359 逐频段径向映射",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "V1 1280 F359 画面与控件",
+      "ok": true,
+      "detail": {
+        "ink": 49187,
+        "ok": true,
+        "readings": [
+          128,
+          586,
+          0
+        ]
+      }
+    },
+    {
+      "name": "Q3 1280 F359 DFT 及 UI",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "V2 三帧异构 1280",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "U1 调音面板",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "U4 调音时画面触点可见 1440",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "U4 调音时画面触点可见 1280",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "U4 调音时画面触点可见 390",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "U2 隐藏调音面板",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "U3 自然播放至结尾",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "F1 静音播放和暂停",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "F2 下一帧",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "F3 上一帧",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "F4 毫秒跳转",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "F5 场景切换",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "V3 切回无残影",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "V5 静音后所有径向柱回到底长",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "Q4 空混音",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "F6 下界",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "F7 上界",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "S1 编钟实际击数 0 · 小节 1",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "S1 编钟实际击数 0 · 小节 2",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "S1 编钟实际击数 0 · 小节 3",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "S1 编钟实际击数 0 · 小节 4",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "S1 编钟实际击数 0 · 小节 5",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "S1 编钟实际击数 0 · 小节 6",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "S1 编钟实际击数 0 · 小节 7",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "S1 编钟实际击数 0 · 小节 8",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "S1 编钟实际击数 16 · 小节 1",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "S1 编钟实际击数 16 · 小节 2",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "S1 编钟实际击数 16 · 小节 3",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "S1 编钟实际击数 16 · 小节 4",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "S1 编钟实际击数 16 · 小节 5",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "S1 编钟实际击数 16 · 小节 6",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "S1 编钟实际击数 16 · 小节 7",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "S1 编钟实际击数 16 · 小节 8",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "S1 编钟实际击数 7 · 小节 1",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "S1 编钟实际击数 7 · 小节 2",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "S1 编钟实际击数 7 · 小节 3",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "S1 编钟实际击数 7 · 小节 4",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "S1 编钟实际击数 7 · 小节 5",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "S1 编钟实际击数 7 · 小节 6",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "S1 编钟实际击数 7 · 小节 7",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "S1 编钟实际击数 7 · 小节 8",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "S2 首步删除",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "F8 参数不移动播放头",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "F9a 一键复位状态",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "F9b 一键复位画面",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "F9c 一键复位声轨",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "F10 独立离线同帧",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "F11 无设备播放",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "F12 console / pageerror / 外链",
+      "ok": true,
+      "detail": []
+    }
+  ],
+  "frames": [
+    {
+      "width": 1440,
+      "frame": 0,
+      "bpm": 128,
+      "peakHz": 141,
+      "active": 47,
+      "hash": "84c9ea5730b679d9b4534a14e977c6e4d2fcbfc640bb0872bd80e28508a325e1"
+    },
+    {
+      "width": 1440,
+      "frame": 180,
+      "bpm": 128,
+      "peakHz": 152,
+      "active": 56,
+      "hash": "4b763daf4cff7a1d5078cf25e6adacaf006ea9639cf9e5db838dadb89be06642"
+    },
+    {
+      "width": 1440,
+      "frame": 359,
+      "bpm": 128,
+      "peakHz": 586,
+      "active": 0,
+      "hash": "10844e3f460841a2dde1a9389261bfbe35695855c8c2691dd2f60eda14e962c1"
+    },
+    {
+      "width": 1280,
+      "frame": 0,
+      "bpm": 128,
+      "peakHz": 141,
+      "active": 47,
+      "hash": "f5990fd67841483dce53c072dc194fcba7b5c1fdbada8631be0d1a368a0948cc"
+    },
+    {
+      "width": 1280,
+      "frame": 180,
+      "bpm": 128,
+      "peakHz": 152,
+      "active": 56,
+      "hash": "1d2f53e7bceb7c44c88f389a29710868c6d092c89d4fa3b97d89b59f40c9512f"
+    },
+    {
+      "width": 1280,
+      "frame": 359,
+      "bpm": 128,
+      "peakHz": 586,
+      "active": 0,
+      "hash": "7277ec43f522fe313e24bf6b5c44defce353177ab0ad8bc077ec687bb0aca870"
+    }
+  ],
+  "errors": [],
+  "pass": true,
+  "browser": "159.0.8154.113"
+}
